@@ -10,7 +10,7 @@
 
 <p><img src="cards/activity.svg" alt="Contributions per month, Jan 2026 to Dec 2026. Current streak 1 day, 54 active days, busiest day 17 contributions on 25 Jun 2026." width="100%"/></p>
 
-<p><a href="https://github.com/riokishanea/mlh-app"><img src="cards/repo-1.svg" alt="mlh-app: repository (Python, 0 stars)" width="100%"/></a></p>
+<p><a href="https://github.com/riokishanea/civic-sense-ai"><img src="cards/repo-1.svg" alt="civic-sense-ai: repository (Python, 0 stars)" width="100%"/></a></p>
 <p><a href="https://github.com/riokishanea/movie-app-jsmastery"><img src="cards/repo-2.svg" alt="movie-app-jsmastery: Find Movies You'll Enjoy Without the Hassle (JavaScript, 0 stars)" width="100%"/></a></p>
 <p><a href="https://github.com/riokishanea/zulip"><img src="cards/repo-3.svg" alt="zulip: Zulip server and web application. Open-source team chat that helps teams stay productive and focused. (Python, 0 stars)" width="100%"/></a></p>
 <p><a href="https://github.com/riokishanea/password-manager-cli"><img src="cards/repo-4.svg" alt="password-manager-cli: Basic password manager built in python. (Python, 1 stars)" width="100%"/></a></p>
