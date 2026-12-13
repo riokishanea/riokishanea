@@ -1,39 +1,7 @@
 {
  "login": "riokishanea",
- "total": 165,
+ "total": 166,
  "weeks": [
-  {
-   "contributionDays": [
-    {
-     "date": "2025-12-07",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-08",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-09",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-10",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-11",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-12",
-     "contributionCount": 0
-    },
-    {
-     "date": "2025-12-13",
-     "contributionCount": 0
-    }
-   ]
-  },
   {
    "contributionDays": [
     {
@@ -1697,13 +1665,21 @@
      "contributionCount": 0
     }
    ]
+  },
+  {
+   "contributionDays": [
+    {
+     "date": "2026-12-13",
+     "contributionCount": 1
+    }
+   ]
   }
  ],
  "pinned": [
   {
-   "name": "mlh-app",
+   "name": "civic-sense-ai",
    "description": null,
-   "url": "https://github.com/riokishanea/mlh-app",
+   "url": "https://github.com/riokishanea/civic-sense-ai",
    "stargazerCount": 0,
    "forkCount": 0,
    "primaryLanguage": {
